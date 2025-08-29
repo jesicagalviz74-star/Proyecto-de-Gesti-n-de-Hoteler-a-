@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Hotel Paraíso - Inicio de Sesión</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #a8edea, #fed6e3);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .login-container {
+      background-color: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+      width: 350px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #2c3e50;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    input[type="text"],
+    input[type="password"],
+    input[type="number"] {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .actions {
+      margin-top: 20px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.9em;
+    }
+
+    .actions a {
+      color: #3498db;
+      text-decoration: none;
+    }
+
+    .actions a:hover {
+      text-decoration: underline;
+    }
+
+    .login-btn {
+      width: 100%;
+      padding: 10px;
+      background-color: #27ae60;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 1em;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+
+    .login-btn:hover {
+      background-color: #219150;
+    }
+  </style>
+</head>
+<body>
+  <div class="login-container">
+    <h2>Hotel Paraíso</h2>
+    <form>
+      <label for="usuario">Usuario</label>
+      <input type="text" id="usuario" name="usuario" placeholder="Ej. Lorena123456">
+
+      <label for="contraseña">Contraseña</label>
+      <input type="password" id="contraseña" name="contraseña">
+
+      <label for="codigo">Código de Confirmación</label>
+      <input type="number" id="codigo" name="codigo" placeholder="Ej. 0409">
+
+      <div class="actions">
+        <a href="#">Recuperar contraseña</a>
+        <a href="#">Nuevo usuario</a>
+      </div>
+
+      <button type="submit" class="login-btn">Ingresar</button>
+    </form>
+  </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Registro de Huéspedes - Hotel Paraíso</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #fbc2eb, #a6c1ee);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .registro-container {
+      background-color: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+      width: 400px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #34495e;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    input[type="text"],
+    input[type="number"] {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .servicios {
+      margin-top: 20px;
+    }
+
+    .servicios label {
+      font-weight: normal;
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    .servicios input[type="checkbox"] {
+      margin-right: 10px;
+    }
+
+    .registro-btn {
+      width: 100%;
+      padding: 10px;
+      background-color: #e67e22;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 1em;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+
+    .registro-btn:hover {
+      background-color: #d35400;
+    }
+  </style>
+</head>
+<body>
+  <div class="registro-container">
+    <h2>Registro de Huéspedes</h2>
+    <form>
+      <label for="nombre">Nombre del huésped</label>
+      <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez">
+
+      <label for="habitacion">Número de habitación</label>
+      <input type="number" id="habitacion" name="habitacion" placeholder="Ej. 205">
+
+      <div class="servicios">
+        <label><input type="checkbox" name="servicio" value="spa"> Spa (1 hora) – $50.000</label>
+        <label><input type="checkbox" name="servicio" value="cena"> Cena gourmet – $90.000</label>
+        <label><input type="checkbox" name="servicio" value="tour"> Tour guiado por la ciudad – $120.000</label>
+      </div>
+
+      <button type="submit" class="registro-btn">Ingresar</button>
+    </form>
+  </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Confirmación de Solicitud - Hotel Paraíso</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #d4fc79, #96e6a1);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .confirmacion-container {
+      background-color: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+      width: 400px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #2c3e50;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin-top: 20px;
+    }
+
+    ul li {
+      padding: 10px 0;
+      border-bottom: 1px solid #eee;
+      font-size: 1em;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .total {
+      font-weight: bold;
+      font-size: 1.1em;
+      margin-top: 20px;
+      text-align: right;
+      color: #27ae60;
+    }
+
+    .confirmar-btn {
+      width: 100%;
+      padding: 10px;
+      background-color: #2980b9;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 1em;
+      cursor: pointer;
+      margin-top: 25px;
+    }
+
+    .confirmar-btn:hover {
+      background-color: #2471a3;
+    }
+  </style>
+</head>
+<body>
+  <div class="confirmacion-container">
+    <h2>Confirmación de Solicitud</h2>
+    <ul>
+      <li><span>Spa (1 hora)</span><span>$50.000</span></li>
+      <li><span>Cena gourmet</span><span>$90.000</span></li>
+      <li><span>Tour guiado</span><span>$120.000</span></li>
+    </ul>
+    <div class="total">Total: $260.000</div>
+    <button class="confirmar-btn">Confirmar Reserva</button>
+  </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Error de Usuario - Hotel Paraíso</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #ffecd2, #fcb69f);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .error-container {
+      background-color: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+      width: 400px;
+      text-align: center;
+    }
+
+    h2 {
+      color: #e74c3c;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1em;
+      color: #2c3e50;
+      margin-bottom: 30px;
+    }
+
+    .volver-btn {
+      padding: 10px 20px;
+      background-color: #3498db;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 1em;
+      cursor: pointer;
+    }
+
+    .volver-btn:hover {
+      background-color: #2980b9;
+    }
+  </style>
+</head>
+<body>
+  <div class="error-container">
+    <h2>¡Ha ocurrido un error!</h2>
+    <p>Lo sentimos, hubo un problema con el usuario. Por favor, inténtalo de nuevo.</p>
+    <button class="volver-btn" onclick="window.history.back()">Volver</button>
+  </div>
+</body>
+</html>
